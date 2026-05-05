@@ -79,7 +79,7 @@ export function AuthPage() {
               <MessageSquareText className="w-8 h-8 text-white" />
             </motion.div>
             <h1 className="text-3xl font-bold text-surface-50 tracking-tight">
-              AnonChat
+              Roomly
             </h1>
             <p className="mt-2 text-ink-200 text-sm">
               Jump in. No sign-up required.

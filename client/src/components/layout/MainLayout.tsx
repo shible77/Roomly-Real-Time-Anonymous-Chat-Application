@@ -84,7 +84,7 @@ export function MainLayout() {
             </svg>
           </button>
           <span className="text-sm font-semibold text-surface-100">
-            {activeRoom ? `#${activeRoom.name}` : 'AnonChat'}
+            {activeRoom ? `#${activeRoom.name}` : 'Roomly'}
           </span>
         </div>
 

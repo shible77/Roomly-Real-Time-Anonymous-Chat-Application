@@ -34,7 +34,7 @@ export function RoomList({ rooms, loading, onSelectRoom }: RoomListProps) {
           <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-brand shadow-glow-sm">
             <MessageSquareText className="h-3.5 w-3.5 text-white" />
           </div>
-          <span className="text-sm font-semibold text-surface-50 tracking-tight">AnonChat</span>
+          <span className="text-sm font-semibold text-surface-50 tracking-tight">Roomly</span>
         </div>
         <button
           onClick={() => setShowCreateModal(true)}
